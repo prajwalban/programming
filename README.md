@@ -236,6 +236,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/prajwalban/programming/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/prajwalban/programming/tree/master/2000-reverse-prefix-of-word) |
 | [2047-number-of-valid-words-in-a-sentence](https://github.com/prajwalban/programming/tree/main/2047-number-of-valid-words-in-a-sentence/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prajwalban/programming/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/prajwalban/programming/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/prajwalban/programming/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/prajwalban/programming/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
@@ -534,6 +535,7 @@
 | [0942-di-string-match](https://github.com/prajwalban/programming/tree/master/0942-di-string-match) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/prajwalban/programming/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/prajwalban/programming/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prajwalban/programming/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/prajwalban/programming/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Union-Find
 |  |
@@ -654,6 +656,7 @@
 | [0509-fibonacci-number](https://github.com/prajwalban/programming/tree/main/0509-fibonacci-number/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/prajwalban/programming/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1025-divisor-game](https://github.com/prajwalban/programming/tree/main/1025-divisor-game/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prajwalban/programming/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Backtracking
 |  |
 | ------- |
