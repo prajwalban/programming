@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/prajwalban/programming/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/prajwalban/programming/tree/main/0027-remove-element/) | Easy |
 | [0031-next-permutation](https://github.com/prajwalban/programming/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prajwalban/programming/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
@@ -416,6 +417,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/prajwalban/programming/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/prajwalban/programming/tree/main/0041-first-missing-positive/) | Hard |
 | [0076-minimum-window-substring](https://github.com/prajwalban/programming/tree/main/0076-minimum-window-substring/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/prajwalban/programming/tree/main/0128-longest-consecutive-sequence/) | Medium |
