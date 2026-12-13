@@ -104,6 +104,7 @@
 | [2215-find-the-difference-of-two-arrays](https://github.com/prajwalban/programming/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2256-minimum-average-difference](https://github.com/prajwalban/programming/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/prajwalban/programming/tree/master/2295-replace-elements-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/prajwalban/programming/tree/master/2301-match-substring-after-replacement) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/prajwalban/programming/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/prajwalban/programming/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/prajwalban/programming/tree/master/2540-minimum-common-value) |
@@ -246,6 +247,7 @@
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/prajwalban/programming/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/prajwalban/programming/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/prajwalban/programming/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2301-match-substring-after-replacement](https://github.com/prajwalban/programming/tree/master/2301-match-substring-after-replacement) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/prajwalban/programming/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prajwalban/programming/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/prajwalban/programming/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
@@ -339,6 +341,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/prajwalban/programming/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0796-rotate-string](https://github.com/prajwalban/programming/tree/main/0796-rotate-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/prajwalban/programming/tree/master/2301-match-substring-after-replacement) |
 ## Linked List
 |  |
 | ------- |
@@ -469,6 +472,7 @@
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/prajwalban/programming/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/prajwalban/programming/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/prajwalban/programming/tree/master/2295-replace-elements-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/prajwalban/programming/tree/master/2301-match-substring-after-replacement) |
 | [2540-minimum-common-value](https://github.com/prajwalban/programming/tree/master/2540-minimum-common-value) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/prajwalban/programming/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/prajwalban/programming/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
