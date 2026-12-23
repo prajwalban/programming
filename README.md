@@ -119,6 +119,7 @@
 | [3452-sum-of-good-numbers](https://github.com/prajwalban/programming/tree/main/3452-sum-of-good-numbers/) | Easy |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/prajwalban/programming/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/prajwalban/programming/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3718-smallest-missing-multiple-of-k](https://github.com/prajwalban/programming/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/prajwalban/programming/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prajwalban/programming/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/prajwalban/programming/tree/main/3909-compare-sums-of-bitonic-parts/) | Medium |
@@ -492,6 +493,7 @@
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/prajwalban/programming/tree/main/3159-find-occurrences-of-an-element-in-an-array/) | Medium |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/prajwalban/programming/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/prajwalban/programming/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3718-smallest-missing-multiple-of-k](https://github.com/prajwalban/programming/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/prajwalban/programming/tree/main/3731-find-missing-elements/) | Easy |
 ## Sorting
 |  |
