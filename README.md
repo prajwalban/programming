@@ -269,6 +269,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prajwalban/programming/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/prajwalban/programming/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prajwalban/programming/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/prajwalban/programming/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/prajwalban/programming/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
@@ -305,6 +306,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/prajwalban/programming/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/prajwalban/programming/tree/main/3870-count-commas-in-range/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/prajwalban/programming/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/prajwalban/programming/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -768,6 +770,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/prajwalban/programming/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prajwalban/programming/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/prajwalban/programming/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3894-traffic-signal-color](https://github.com/prajwalban/programming/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
